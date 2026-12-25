@@ -1,0 +1,7 @@
+1. Copiez vos photos ici. Nom : suv.jpg, berline-noir.jpg, coupe.jpg, etc.
+2. Dans le dossier du projet : npm install, puis npm run photos
+3. Une image du même nom dans public/images est remplacée.
+4. Nouveau véhicule : ajoutez une ligne v(...) dans data/site.js, par exemple
+   v("coupe", "Coupé", 4, "Automatique", 0, "Pour les grandes occasions.", "/images/coupe.webp"),
+5. Véhicules sans photo : nommez la photo d'après son code (prado.jpg, van-vip.jpg...)
+   puis écrivez "/images/prado.webp" à la fin de sa ligne dans data/site.js.
