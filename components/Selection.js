@@ -38,7 +38,7 @@ export default function Panier() {
     ouvrir(`Demande de location\nNom : ${nom}\nVéhicules : ${choisis.map((v) => v.nom).join(", ")}\nDu ${debut} au ${fin} (${jours} j)`);
   };
   return (<>
-    <button className="panier" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert}><FaKey /> Ma sélection <b>{l.length}</b></button>
+    <button className="panier" onClick={() => setOuvert(!ouvert)} aria-expanded={ouvert}><FaKey aria-hidden="true" /> <span className="libelle">Ma sélection</span> <b>{l.length}</b></button>
     {ouvert && (
       <aside className="tiroir" aria-label="Ma sélection" onKeyDown={(e) => e.key === "Escape" && setOuvert(false)}>
         <button className="fermer" onClick={() => setOuvert(false)} aria-label="Fermer"><FaXmark /></button>

@@ -1,7 +1,6 @@
-import Link from "next/link";
 import { FaWhatsapp, FaPhone, FaLocationDot, FaClock, FaEnvelope } from "react-icons/fa6";
 import { site } from "@/data/site";
-import Panier from "@/components/Selection";
+import Navigation from "@/components/Navigation";
 import "@fontsource/big-shoulders-display/900";
 import "@fontsource/permanent-marker";
 import "@fontsource-variable/jost";
@@ -20,8 +19,7 @@ export default function Layout({ children }) {
     <html lang="fr" data-scroll-behavior="smooth">
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
-        <header><Link href="/" className="marque">{site.logo ? <img src={site.logo} alt={site.nom} /> : site.nom}</Link>
-          <nav>{site.menu.map(([h, t]) => <Link key={h} href={h}>{t}</Link>)}</nav><Panier /></header>
+        <Navigation />
         <main>{children}</main>
         <footer><p className="marque">{site.nom}</p>
           <p><FaLocationDot /> {site.adresse}<br /><FaClock /> {site.horaires}</p>

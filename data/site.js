@@ -1,6 +1,6 @@
 // INFOS GÉNÉRALES : à remplacer par les vôtres
 export const site = {
-  nom: "Votre Agence Auto", logo: "", url: "https://www.exemple.ci",
+  nom: "Votre Agence Auto", logo: "", url: "https://cars-web-topaz.vercel.app/",
   whatsapp: "2250700000000", telephone: "+225 07 00 00 00 00", email: "contact@exemple.ci",
   adresse: "Adresse de l’agence, Abidjan", horaires: "Lundi au samedi, 8 h à 18 h",
   description: "Location de voiture à Abidjan avec ou sans chauffeur : citadines, berlines, SUV, 4x4, pick-up et minibus. Devis rapide sur WhatsApp.",
